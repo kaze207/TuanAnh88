@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mua xe ô tô cũ - Tìm kiếm và lọc | TUAN ANH 88</title>
+  <meta name="description" content="Tìm ô tô cũ theo từ khóa, hãng, dòng xe, giá, năm sản xuất, số km, nhiên liệu, hộp số và khu vực.">
+  <meta name="theme-color" content="#13306b">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/pages/cars.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main id="main" tabindex="-1">
+    <div class="container">
+      <div class="page-head"><h1>Mua xe ô tô cũ tại Hà Nội</h1><p>Toàn bộ xe thuộc sở hữu showroom TUAN ANH 88, bán trực tiếp không qua trung gian.</p></div>
+      <div class="listing">
+        <aside class="filters" id="filters" aria-label="Bộ lọc">
+          <form id="filter-form">
+            <div class="head"><h2>Bộ lọc</h2><div class="row"><button type="button" class="btn ghost sm" id="reset-filters">Xóa lọc</button>
+              <button type="button" class="icon-btn close-mobile" aria-label="Đóng bộ lọc"><svg class="icon" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div></div>
+            <div class="field"><label for="f-q">Từ khóa</label><input id="f-q" name="q" class="input" type="search" placeholder="Hãng, dòng xe, phiên bản..." maxlength="100"></div>
+            <div class="field"><label for="f-brand">Hãng xe</label><select id="f-brand" name="brandId" class="select"></select></div>
+            <div class="field"><label for="f-model">Dòng xe</label><select id="f-model" name="modelId" class="select"></select></div>
+            <div class="field"><label>Giá (triệu đồng)</label><div class="range">
+              <input name="priceMin" class="input" type="number" min="0" step="10" placeholder="Từ" aria-label="Giá từ (triệu đồng)">
+              <input name="priceMax" class="input" type="number" min="0" step="10" placeholder="Đến" aria-label="Giá đến (triệu đồng)"></div></div>
+            <div class="field"><label>Năm sản xuất</label><div class="range">
+              <input name="yearMin" data-year class="input" type="number" min="1950" placeholder="Từ năm" aria-label="Từ năm">
+              <input name="yearMax" data-year class="input" type="number" min="1950" placeholder="Đến năm" aria-label="Đến năm"></div></div>
+            <div class="field"><label for="f-km">Số km tối đa</label><input id="f-km" name="mileageMax" class="input" type="number" min="0" step="5000" placeholder="Ví dụ 50000"></div>
+            <div class="field"><label for="f-body">Kiểu dáng</label><select id="f-body" name="bodyTypeId" class="select"></select></div>
+            <div class="field"><label for="f-fuel">Nhiên liệu</label><select id="f-fuel" name="fuelTypeId" class="select"></select></div>
+            <div class="field"><label for="f-trans">Hộp số</label><select id="f-trans" name="transmissionId" class="select"></select></div>
+            <div class="field"><label for="f-origin">Xuất xứ</label><select id="f-origin" name="origin" class="select"><option value="">Tất cả</option><option value="DOMESTIC">Lắp ráp trong nước</option><option value="IMPORTED">Nhập khẩu</option></select></div>
+            <div class="field"><label for="f-district">Khu vực Hà Nội</label><select id="f-district" name="districtId" class="select"></select></div>
+            <button type="submit" class="btn block mt-4">Áp dụng bộ lọc</button>
+            <div class="apply-mobile"><button type="submit" class="btn block">Xem kết quả</button></div>
+          </form>
+        </aside>
+        <section aria-label="Kết quả tìm kiếm">
+          <div class="toolbar">
+            <div class="row"><button type="button" class="btn secondary sm filter-toggle"><svg class="icon" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>Bộ lọc</button>
+              <span class="count" id="result-count" aria-live="polite"></span></div>
+            <label class="row small">Sắp xếp
+              <select id="sort" class="select"><option value="newest">Mới đăng nhất</option><option value="price_asc">Giá thấp đến cao</option><option value="price_desc">Giá cao đến thấp</option><option value="year_desc">Năm sản xuất mới nhất</option><option value="mileage_asc">Ít km nhất</option><option value="popular">Xem nhiều nhất</option></select></label>
+          </div>
+          <div class="active-filters" id="active-filters"></div>
+          <div class="car-grid" id="results"></div>
+          <nav class="pagination" id="pagination" aria-label="Phân trang"></nav>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><div class="container"><div class="alert warning">Trang cần bật JavaScript để hoạt động.</div></div></noscript>
+  <script type="module" src="/assets/js/pages/cars.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "car-market",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Car Market - Website quản lý mua bán ô tô cũ",
+  "scripts": {
+    "install:all": "npm install --prefix backend",
+    "start": "npm start --prefix backend",
+    "dev": "npm run dev --prefix backend",
+    "db:setup": "npm run db:setup --prefix backend",
+    "test": "npm test --prefix backend",
+    "lint": "npm run lint --prefix backend"
+  }
+}

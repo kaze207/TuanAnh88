@@ -1,0 +1,28 @@
+# Thư viện cài bằng npm (tải lại bằng npm install)
+node_modules/
+
+# Cấu hình chứa mật khẩu - tuyệt đối không đưa lên GitHub
+.env
+.env.*
+!.env.example
+
+# Ảnh người dùng tải lên khi chạy thật (giữ lại thư mục trống)
+backend/uploads/**
+!backend/uploads/avatars/
+!backend/uploads/cars/
+!backend/uploads/**/.gitkeep
+
+# Kết quả kiểm thử
+coverage/
+tests/e2e/report/
+tests/e2e/test-results/
+playwright-report/
+
+# Nhật ký và tệp tạm
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.bak

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phân tích thị trường ô tô cũ | TUAN ANH 88</title>
+  <meta name="description" content="Giá trung bình theo hãng, năm sản xuất, kiểu dáng, nhiên liệu và khu vực; công cụ giá tham khảo.">
+  <meta name="theme-color" content="#13306b">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/pages/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/pages/tools.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main id="main" tabindex="-1">
+    <div class="container">
+      <div class="page-head"><h1>Phân tích thị trường</h1><p>Số liệu tổng hợp từ các xe đang bán và đã bán của showroom TUAN ANH 88 tại Hà Nội.</p></div>
+      <div class="stat-grid" id="market-summary"></div>
+      <div class="card mt-6"><div class="card-header"><h2>Giá tham khảo theo dòng xe</h2></div><div class="card-body">
+        <form class="filter-bar" id="estimate-form">
+          <div class="field"><label for="e-brand">Hãng</label><select id="e-brand" class="select" required></select></div>
+          <div class="field"><label for="e-model">Dòng xe</label><select id="e-model" name="modelId" class="select" required></select></div>
+          <div class="field"><label for="e-year">Năm sản xuất</label><input id="e-year" name="year" class="input" type="number" min="1990" required></div>
+          <button class="btn" type="submit">Xem giá tham khảo</button>
+        </form><div id="estimate-result"></div></div></div>
+      <div class="charts-grid mt-6">
+        <div class="card"><div class="card-header"><h2>Giá trung bình theo năm sản xuất</h2></div><div class="card-body"><div id="chart-year"></div></div></div>
+        <div class="card"><div class="card-header"><h2>Phân bố theo khoảng giá</h2></div><div class="card-body"><div id="chart-buckets"></div></div></div>
+        <div class="card"><div class="card-header"><h2>Giá trung bình theo hãng</h2></div><div class="card-body"><div id="chart-brand"></div></div></div>
+        <div class="card"><div class="card-header"><h2>Số tin theo kiểu dáng</h2></div><div class="card-body"><div id="chart-body"></div></div></div>
+        <div class="card"><div class="card-header"><h2>Số tin theo nhiên liệu</h2></div><div class="card-body"><div id="chart-fuel"></div></div></div>
+        <div class="card"><div class="card-header"><h2>Khu vực ở Hà Nội nhiều xe nhất</h2></div><div class="card-body"><div id="chart-province"></div></div></div>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><div class="container"><div class="alert warning">Trang cần bật JavaScript để hoạt động.</div></div></noscript>
+  <script type="module" src="/assets/js/pages/market.js"></script>
+</body>
+</html>

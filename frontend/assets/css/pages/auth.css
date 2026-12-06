@@ -1,0 +1,17 @@
+/* Trang đăng nhập, đăng ký, quên mật khẩu */
+.auth-wrap { display: grid; grid-template-columns: 1fr 1fr; min-height: calc(100vh - 64px); }
+.auth-side { background: linear-gradient(160deg, var(--navy-950), var(--navy-800)); color: #fff; padding: var(--s-16) var(--s-10); display: flex; flex-direction: column; justify-content: center; }
+.auth-side h2 { color: #fff; font-size: var(--t-h1); }
+.auth-side p, .auth-side li { color: #c9d3e4; }
+.auth-side ul { padding-left: var(--s-5); }
+.auth-main { display: flex; align-items: center; justify-content: center; padding: var(--s-10) var(--s-5); }
+.auth-card { width: 100%; max-width: 440px; }
+.auth-card h1 { font-size: var(--t-h2); }
+.auth-card form .field + .field { margin-top: var(--s-4); }
+.auth-card .btn.block { margin-top: var(--s-5); }
+.demo-accounts { margin-top: var(--s-5); font-size: var(--t-xs); }
+.demo-accounts button { margin: 4px 4px 0 0; }
+@media (max-width: 900px) {
+  .auth-wrap { grid-template-columns: 1fr; }
+  .auth-side { display: none; }
+}

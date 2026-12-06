@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tìm xe theo bản đồ Hà Nội | TUAN ANH 88</title>
+  <meta name="description" content="Xem số lượng xe showroom TUAN ANH 88 đang bán ở từng khu vực trên bản đồ Hà Nội.">
+  <meta name="theme-color" content="#13306b">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/assets/css/pages/tools.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main id="main" tabindex="-1">
+    <div class="container">
+      <div class="page-head"><h1>Tìm xe theo bản đồ Hà Nội</h1><p>Bấm vào vòng tròn ở mỗi khu vực trên bản đồ Hà Nội để xem xe showroom TUAN ANH 88 đang bán tại đó.</p></div>
+      <div class="map-layout">
+        <div id="map" role="region" aria-label="Bản đồ Hà Nội"></div>
+        <div class="card map-side"><div class="card-header"><h2>Theo khu vực Hà Nội</h2></div><div id="province-list"></div></div>
+      </div>
+      <section class="section"><div class="section-title"><h2 id="map-cars-title">Xe tại khu vực đã chọn</h2><a id="map-cars-more" href="/cars.html">Xem tất cả</a></div><div class="car-grid" id="map-cars"></div></section>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><div class="container"><div class="alert warning">Trang cần bật JavaScript để hoạt động.</div></div></noscript>
+  <script src="/assets/vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="/assets/js/pages/map.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng nhập | TUAN ANH 88</title>
+  <meta name="description" content="Đăng nhập tài khoản TUAN ANH 88.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#13306b">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/pages/auth.css">
+</head>
+<body data-page="login">
+  <header id="site-header"></header>
+  <main id="main" tabindex="-1">
+    <div class="auth-wrap"><aside class="auth-side"><h2>TUAN ANH 88</h2><p>Showroom ô tô đã qua sử dụng tại Hà Nội — bán trực tiếp, không qua trung gian.</p><ul><li>100% xe thuộc sở hữu showroom TUAN ANH 88</li><li>Đặt lịch xem xe tại Hà Nội, tự động tránh trùng giờ</li><li>Nhắn tin trực tiếp với showroom</li><li>Chỉ bán và bàn giao xe tại Hà Nội</li></ul></aside>
+      <div class="auth-main"><div class="auth-card card card-body">
+        <h1>Đăng nhập</h1><p class="muted">Chưa có tài khoản? <a href="/register.html">Đăng ký miễn phí</a></p>
+        <form id="login-form" novalidate>
+          <div class="alert danger hidden form-error" role="alert"></div>
+          <div class="field mt-4"><label for="email" class="required">Email</label><input id="email" name="email" type="email" class="input" autocomplete="email" required maxlength="255"></div>
+          <div class="field"><label for="password" class="required">Mật khẩu</label><div class="input-group"><input id="password" name="password" type="password" class="input" autocomplete="current-password" required maxlength="72"><button type="button" class="btn ghost sm addon" data-toggle-pass="password">Hiện</button></div></div>
+          <div class="row between mt-2"><span></span><a href="/forgot-password.html" class="small">Quên mật khẩu?</a></div>
+          <button type="submit" class="btn block lg">Đăng nhập</button>
+        </form>
+        <div class="demo-accounts alert info hidden" id="demo-accounts"><strong>Tài khoản dùng thử (chỉ hiện khi chạy trên máy):</strong><br>
+          <button type="button" class="btn secondary sm" data-email="admin1@carmarket.vn" data-password="CarMarket@2026">Admin 1</button>
+          <button type="button" class="btn secondary sm" data-email="khang.vo@carmarket.vn" data-password="User@12345">Nhân viên</button>
+          <button type="button" class="btn secondary sm" data-email="tuananh88@carmarket.vn" data-password="TuanAnh88@2026">Showroom</button>
+          <button type="button" class="btn secondary sm" data-email="dung.pham@example.com" data-password="User@12345">Khách hàng</button>
+          <button type="button" class="btn secondary sm" data-email="tai.bui@example.com" data-password="User@12345">Tài khoản bị khóa</button></div>
+      </div></div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><div class="container"><div class="alert warning">Trang cần bật JavaScript để hoạt động.</div></div></noscript>
+  <script type="module" src="/assets/js/pages/auth.js"></script>
+</body>
+</html>

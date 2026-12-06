@@ -1,0 +1,17 @@
+/* Bản đồ, tính trả góp, phân tích thị trường */
+.map-layout { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: var(--s-5); }
+#map { height: 600px; border-radius: var(--r-lg); border: 1px solid var(--border); z-index: 0; }
+.map-side { max-height: 600px; overflow-y: auto; }
+.map-province { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: var(--s-3) var(--s-4); border: 0; border-bottom: 1px solid var(--border); background: transparent; text-align: left; }
+.map-province:hover, .map-province.active { background: var(--navy-50); }
+.leaflet-popup-content { font-family: var(--font); }
+.leaflet-popup-content a { font-weight: 600; }
+@media (max-width: 960px) { .map-layout { grid-template-columns: 1fr; } #map { height: 420px; } }
+
+.loan-layout { display: grid; grid-template-columns: 420px minmax(0, 1fr); gap: var(--s-5); align-items: start; }
+@media (max-width: 960px) { .loan-layout { grid-template-columns: 1fr; } }
+.loan-result .big { font-size: clamp(1.6rem, 7vw, var(--t-h1)); overflow-wrap: anywhere; font-weight: 800; color: var(--primary); }
+.range-input { width: 100%; accent-color: var(--primary); }
+.schedule-wrap { max-height: 420px; overflow-y: auto; }
+.loan-mini { background: var(--navy-50); border: 1px solid var(--navy-100); border-radius: var(--r-md); padding: var(--s-4); }
+.loan-mini .big { font-size: var(--t-h3); font-weight: 700; color: var(--primary); }

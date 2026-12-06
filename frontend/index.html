@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TUAN ANH 88 - Thế giới xe sang &amp; Ô tô cũ uy tín</title>
+  <meta name="description" content="TUAN ANH 88: showroom bán ô tô cũ trực tiếp tại Hà Nội, không qua trung gian; lọc theo khu vực Hà Nội, đặt lịch xem xe và nhắn tin trực tiếp với showroom.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/pages/home.css">
+</head>
+<body class="mb-theme">
+  <header class="mb-header" id="site-header">
+    <div class="mb-header-inner">
+      <nav class="mb-nav-left" aria-label="Điều hướng chính">
+        <a href="/cars.html">Các mẫu xe</a>
+        <a href="/compare.html">So sánh</a>
+        <a href="/loan.html">Tính trả góp</a>
+        <a href="/market.html">Thương hiệu</a>
+      </nav>
+
+      <a class="mb-center-logo" href="/index.html" aria-label="Trang chủ TUAN ANH 88">
+        <img src="/assets/logo/logo-tuananh88.png" alt="TUAN ANH 88">
+      </a>
+
+      <div class="mb-nav-right">
+        <a class="mb-link-subtle" href="/seller-profile.html">Showroom</a>
+        <a class="mb-icon-btn" href="#search-section" aria-label="Tìm kiếm">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+        </a>
+        <a class="mb-icon-btn" href="/map.html" aria-label="Xe theo khu vực Hà Nội">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path>
+          </svg>
+        </a>
+        <a class="mb-login-btn" id="mb-account-link" href="/login.html">
+          <span class="mb-avatar">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+              <path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12zm0 2.25c-3 0-9 1.5-9 4.5V21h18v-2.25c0-3-6-4.5-9-4.5z"/>
+            </svg>
+          </span>
+          <span id="mb-account-label">Đăng nhập</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="mb-hero">
+      <div class="mb-hero-media">
+        <video class="mb-hero-video" id="hero-video" src="/assets/video/showroom-1.mp4" autoplay muted playsinline preload="auto"></video>
+        <div class="mb-hero-gradient"></div>
+      </div>
+
+      <div class="mb-hero-content">
+        <h1 class="mb-hero-title">Chào mừng đến với<br>thế giới TUAN<br>ANH 88</h1>
+        <div class="mb-hero-actions">
+          <a class="mb-pill-btn mb-pill-outline" href="/cars.html">Tìm hiểu các mẫu xe</a>
+          <a class="mb-pill-btn mb-pill-blue" href="/cars.html?sort=newest">Khám phá ưu đãi tháng 12</a>
+        </div>
+      </div>
+
+      <button class="mb-video-toggle" id="video-toggle" type="button" aria-label="Tạm dừng hoặc phát video">
+        <span id="video-toggle-icon">||</span>
+      </button>
+
+      <div class="mb-brand-switcher" role="tablist" aria-label="Phân khúc xe">
+        <a class="mb-tab active" href="/cars.html">TUAN ANH 88</a>
+        <a class="mb-tab" id="tab-sedan" href="/cars.html?q=Sedan">SEDAN</a>
+        <a class="mb-tab" id="tab-suv" href="/cars.html?q=SUV">SUV &amp; LUXURY</a>
+      </div>
+    </section>
+
+    <section class="mb-search-section" id="search-section">
+      <div class="container">
+        <div class="mb-search-head">
+          <h2>Tìm chiếc ô tô cũ phù hợp tại Hà Nội</h2>
+          <p>Toàn bộ xe thuộc sở hữu showroom TUAN ANH 88, bán trực tiếp tại Hà Nội, không qua trung gian. Lọc theo ngân sách, đặt lịch xem xe và trò chuyện trực tiếp với showroom.</p>
+        </div>
+
+        <form class="hero-search mb-search-bar" id="hero-search" role="search">
+          <input class="input q" name="q" type="search" placeholder="Bạn tìm xe gì? Ví dụ: Mercedes E300, Vios 2021..." aria-label="Từ khóa" maxlength="100">
+          <select class="select" name="brandId" id="hs-brand" aria-label="Hãng xe"><option value="">Tất cả hãng</option></select>
+          <select class="select" name="price" id="hs-price" aria-label="Khoảng giá"><option value="">Mọi mức giá</option></select>
+          <select class="select" name="districtId" id="hs-district" aria-label="Khu vực Hà Nội"><option value="">Toàn Hà Nội</option></select>
+          <button class="btn lg mb-submit-btn" type="submit">Tìm xe</button>
+        </form>
+
+        <div class="mb-stats hero-stats">
+          <div><div class="num" id="stat-listings">0</div><div class="lbl">xe đang bán</div></div>
+          <div><div class="num" id="stat-avg">0</div><div class="lbl">giá trung bình</div></div>
+          <div><div class="num" id="stat-brands">0</div><div class="lbl">hãng xe</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="section"><div class="section-title"><h2>Tìm theo hãng</h2><a href="/cars.html">Xem tất cả xe</a></div><div class="brand-strip" id="brand-strip"></div></section>
+      <section class="section"><div class="section-title"><h2>Xe mới đăng</h2><a href="/cars.html?sort=newest">Xem thêm</a></div><div class="car-grid" id="newest"></div></section>
+      <section class="section"><div class="section-title"><h2>Tìm theo kiểu dáng</h2></div><div class="body-types" id="body-types"></div></section>
+      <section class="section"><div class="section-title"><h2>Tìm theo ngân sách</h2></div><div class="price-ranges" id="price-ranges"></div></section>
+      <section class="section"><div class="section-title"><h2>Được xem nhiều</h2><a href="/cars.html?sort=popular">Xem thêm</a></div><div class="car-grid" id="popular"></div></section>
+      <section class="section">
+        <div class="section-title"><h2>Vì sao chọn TUAN ANH 88</h2></div>
+        <div class="features-grid">
+          <div class="feature"><svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg><h3>Xe của chính showroom</h3><p>Không môi giới, không ký gửi. Toàn bộ xe thuộc sở hữu trực tiếp của TUAN ANH 88.</p></div>
+          <div class="feature"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><h3>Đặt lịch xem xe</h3><p>Chọn giờ phù hợp, showroom xác nhận nhanh, hệ thống tự tránh trùng lịch.</p></div>
+          <div class="feature"><svg class="icon" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.7A8 8 0 1 1 21 12Z"/></svg><h3>Nhắn tin trực tiếp với showroom</h3><p>Trao đổi trực tiếp với TUAN ANH 88 ngay trên website, lưu lại lịch sử rõ ràng.</p></div>
+          <div class="feature"><svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10Z"/><circle cx="12" cy="11" r="2.5"/></svg><h3>Chỉ bán tại Hà Nội</h3><p>Tập trung xem xe, kiểm tra giấy tờ và bàn giao nhanh chóng trong địa bàn Hà Nội.</p></div>
+        </div>
+      </section>
+      <section class="section"><div class="cta"><div><h2>Ghé showroom TUAN ANH 88 tại Hà Nội</h2><p>Xem toàn bộ xe thuộc sở hữu showroom, thông tin liên hệ và đánh giá từ khách hàng đã mua.</p></div><a class="btn lg" href="/seller-profile.html">Xem trang showroom</a></div></section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <noscript><div class="container"><div class="alert warning">Trang cần bật JavaScript để hoạt động.</div></div></noscript>
+  <script type="module" src="/assets/js/pages/home.js"></script>
+</body>
+</html>

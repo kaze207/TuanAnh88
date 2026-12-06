@@ -1,0 +1,47 @@
+/* Trang chi tiết xe, so sánh, trang người bán */
+.detail { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: var(--s-6); align-items: start; padding-top: var(--s-5); }
+.gallery { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg); overflow: hidden; }
+.gallery .main-img { position: relative; aspect-ratio: 16 / 10; background: var(--navy-950); }
+.gallery .main-img img { width: 100%; height: 100%; object-fit: contain; }
+.gallery .nav-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .9); color: var(--text); display: inline-flex; align-items: center; justify-content: center; box-shadow: var(--shadow-1); }
+.gallery .nav-btn.prev { left: var(--s-3); }
+.gallery .nav-btn.next { right: var(--s-3); }
+.gallery .counter { position: absolute; right: var(--s-3); bottom: var(--s-3); }
+.thumbs { display: flex; gap: var(--s-2); padding: var(--s-3); overflow-x: auto; }
+.thumbs button { flex: none; width: 96px; height: 64px; padding: 0; border: 2px solid transparent; border-radius: var(--r-sm); overflow: hidden; background: var(--surface-2); }
+.thumbs button[aria-current="true"] { border-color: var(--primary); }
+.thumbs img { width: 100%; height: 100%; object-fit: cover; }
+.detail-title h1 { font-size: var(--t-h2); margin-bottom: var(--s-2); }
+.detail-price { font-size: var(--t-h1); font-weight: 800; color: var(--price); }
+.spec-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: var(--s-3); }
+.spec { display: flex; gap: var(--s-3); align-items: center; padding: var(--s-3); border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface-2); }
+.spec .icon { color: var(--navy-600); }
+.spec .k { font-size: var(--t-2xs); color: var(--text-3); }
+.spec .v { font-weight: 600; font-size: var(--t-sm); }
+.feature-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--s-4); }
+.feature-groups h4 { font-size: var(--t-sm); margin-bottom: var(--s-2); color: var(--text-2); }
+.feature-groups ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: var(--t-sm); }
+.feature-groups li { display: flex; gap: var(--s-2); align-items: center; }
+.feature-groups li .icon { width: 16px; height: 16px; color: var(--success); }
+.side-card { position: sticky; top: 80px; display: flex; flex-direction: column; gap: var(--s-4); }
+.seller-box { display: flex; gap: var(--s-3); align-items: center; }
+.seller-box .name { font-weight: 600; }
+.actions-col { display: flex; flex-direction: column; gap: var(--s-2); }
+@media (max-width: 960px) {
+  .detail { grid-template-columns: 1fr; }
+  .side-card { position: static; }
+}
+
+/* So sánh */
+.compare-table { table-layout: fixed; min-width: 640px; }
+.compare-table th { width: 180px; background: var(--surface-2); }
+.compare-table td, .compare-table th { padding: var(--s-3); border: 1px solid var(--border); vertical-align: top; font-size: var(--t-sm); }
+.compare-table .car-head img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--r-sm); margin-bottom: var(--s-2); }
+.compare-table .best { color: var(--success); font-weight: 700; }
+
+/* Trang người bán */
+.profile-head { display: flex; gap: var(--s-5); align-items: center; flex-wrap: wrap; }
+.rating-summary { display: grid; grid-template-columns: 140px 1fr; gap: var(--s-5); align-items: center; }
+.rating-summary .big { font-size: 2.5rem; font-weight: 800; line-height: 1; }
+.review { padding: var(--s-4) 0; border-bottom: 1px solid var(--border); }
+.review:last-child { border-bottom: 0; }
